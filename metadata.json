@@ -1,0 +1,5 @@
+{
+  "name": "RPA大赛评分系统",
+  "description": "一个极致简约、专业的RPA大赛评分Web应用，支持实时计算得分与半星评分。",
+  "requestFramePermissions": []
+}
